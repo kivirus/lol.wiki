@@ -23,4 +23,4 @@ default constructor is a empty constructor but constructor have class.
 11. What are Java’s “enum” classes?
 enum class is a set of constants
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-the basic "interfaces" is collection set,list,queue,dequeue,map,sortedSet and sortedMap
+the basic "interfaces" is Collection ,Set,list,Queue,Dequeue,Map,SortedSet and SortedMap
