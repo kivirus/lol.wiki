@@ -1,7 +1,7 @@
 1. Why is Java called the “Platform Independent Programming Language”?
 Platform Independent means we can run code on multiple platforms.
 2. What is the difference between JDK and JRE?
-JDK is for running program but JDK can write the Javaprogramming.
+JRE is for running program but JDK use for write program.
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
